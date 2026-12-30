@@ -4,7 +4,11 @@
 
 Magic Bureau is a personal workspace for coordinating AI agents. You choose what they can read and change, review the evidence, and decide which changes to keep.
 
-**项目状态**　开发中 · 本仓库目前仅提供项目介绍，尚未发布源码或安装包。
+**开发中** · 本仓库展示项目设计与实机截图，尚未发布源码或安装包。截图中的 TeamDesk 是开发版名称，示例使用合成数据。
+
+![夜读学院的雨夜自习室，教员围坐在桌旁，下方是项目选择和任务输入区](./academy.png)
+
+**夜读学院**　点一位教员，查看它负责的任务。也可以在下方选好项目，写下这次委托和验收标准。
 
 ## 一张委托单如何完成
 
@@ -18,6 +22,10 @@ Magic Bureau is a personal workspace for coordinating AI agents. You choose what
 | 开发 | 开发角色在独立副本中提出修改，保留原工作区 | 查看进度，停止任务，或把补充要求排到下一轮 |
 | 验收 | 本机浏览器在桌面和手机视口点击按钮，记录前后截图。独立 QA 对照需求、差异和检查结果复核 | 检查席位数、反馈文字和按钮状态 |
 | 决定 | 保存候选版本和对应的验收记录 | 批注并退回修改，或确认创建本地 Git 分支 |
+
+![工程台的预约验收页，显示席位变化、按钮状态、独立 QA 结论和桌面与手机截图](./engineering.png)
+
+**工程台**　这次测试里，剩余席位从 3 变成 2，预约按钮随即禁用。桌面和手机的检查都通过了，任务仍停在「待你验收」。
 
 如果席位扣对了，按钮却还能点，你可以在差异里标出那一行，连同其他文件的批注一起退回。下一版会重新验收，上一版仍可查看。
 
